@@ -1,22 +1,20 @@
 // src/data/sections.js
-// Datos estáticos para las secciones principales de la aplicación de una sola página.
-export const sections = [
-    {
-        id: "home",
-        title: "Bienvenido a MiSPA",
-        subtitle:
-        "Esta aplicación de una sola página está lista para escalar manteniéndose simple.",
-    },
-    {
-        id: "features",
-        title: "Características",
-        subtitle:
-        "Componentes modulares, diseño limpio y herramientas modernas con React, Vite y Tailwind.",
-    },
-    {
-        id: "contact",
-        title: "Contacto",
-        subtitle:
-        "Preparada para conectarse con APIs y formularios en una iteración futura.",
-    },
+// Datos de secciones reutilizable. Puede recibir config para personalizar contenido por SPA.
+
+export const buildSections = (cfg) => [
+  {
+    id: "home",
+    title: cfg?.brand ?? "Bienvenido",
+    subtitle: cfg?.tagline ?? "Esta es tu aplicación de una sola página.",
+  },
+  {
+    id: "features",
+    title: "Características",
+    subtitle: "Componentes modulares, diseño limpio y herramientas modernas.",
+  },
+  {
+    id: "contact",
+    title: "Contacto",
+    subtitle: "Preparada para conectarse con APIs y formularios.",
+  },
 ];
